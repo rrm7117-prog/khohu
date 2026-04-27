@@ -31,6 +31,7 @@ export default function PoetryBlog() {
           কবিতার জগৎ (Poetry Blog)
         </h1>
 
+        {/* Create Post */}
         <Card className="mb-6">
           <CardContent className="p-4 space-y-3">
             <Input
@@ -50,6 +51,7 @@ export default function PoetryBlog() {
           </CardContent>
         </Card>
 
+        {/* Posts */}
         <div className="space-y-4">
           {posts.length === 0 ? (
             <p className="text-center text-gray-500">
